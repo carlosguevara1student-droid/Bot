@@ -1,0 +1,14 @@
+{
+  "app_name": "GoldScalp AI",
+  "version": "1.0",
+  "signals": [
+    {
+      "symbol": "XAUUSD",
+      "type": "BUY",
+      "entry": 2330.5,
+      "sl": 2328.0,
+      "tp": 2335.0,
+      "reason": "Liquidity Sweep + CHOCH"
+    }
+  ]
+}
